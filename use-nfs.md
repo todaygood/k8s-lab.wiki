@@ -1,7 +1,7 @@
 # 创建pv 
 
 ```bash
-kubectl create -f https://github.com/todaygood/k8s-lab/blob/master/volumes/nfs/nfs-pv.yaml
+kubectl create -f https://raw.githubusercontent.com/todaygood/k8s-lab/master/volumes/nfs/nfs-pv.yaml
 
 [root@k8s1 ~]# kubectl get pv
 NAME      CAPACITY   ACCESSMODES   RECLAIMPOLICY   STATUS    CLAIM                 STORAGECLASS   REASON    AGE
@@ -11,7 +11,7 @@ pv0003    5Gi        RWO           Retain          Bound     default/pvc-nfs0003
 
 # 创建pod 
 ```bash
-kubectl create -f https://github.com/todaygood/k8s-lab/blob/master/volumes/nfs/pod_use_nfs_volume.yaml
+kubectl create -f https://raw.githubusercontent.com/todaygood/k8s-lab/master/volumes/nfs/pod_use_nfs_volume.yaml
 
 [root@k8s0 ~]# kubectl get pods
 NAME                          READY     STATUS    RESTARTS   AGE

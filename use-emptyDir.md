@@ -1,7 +1,7 @@
 # 使用emptyDir 
 emptyDir可以在pod中直接定义使用。
 ```bash
-kubectl create -f https://github.com/todaygood/k8s-lab/blob/master/volumes/emptyDir/emptyDir.yml
+kubectl create -f https://raw.githubusercontent.com/todaygood/k8s-lab/master/volumes/emptyDir/emptyDir.yml
 
 [root@k8s0 ~]# kubectl get pods
 NAME                          READY     STATUS    RESTARTS   AGE
