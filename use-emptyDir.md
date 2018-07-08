@@ -1,5 +1,10 @@
 # 使用emptyDir 
-emptyDir可以在pod中直接定义使用。
+   emptyDir类型的Volume在Pod分配到Node上时被创建，Kubernetes会在Node上自动分配一个目录，因此无需指定宿主机Node上对应的目录文件。 这个目录的初始内容为空，当Pod从Node上移除时，emptyDir中的数据会被永久删除。
+
+   emptyDir Volume主要用于某些应用程序无需永久保存的临时目录，多个容器的共享目录等。
+
+   emptyDir可以在pod中直接定义使用。
+
 ```bash
 kubectl create -f https://raw.githubusercontent.com/todaygood/k8s-lab/master/volumes/emptyDir/emptyDir.yml
 
@@ -15,6 +20,7 @@ web-server-3645659866-2b8nk   0/1       Pending   0          225d
 web-server-3645659866-rt255   0/1       Pending   0          225d
 
 ```
+注意：emptyDir是volume的一种，但不是PersistentVolume,不能通过`kubectl get pv`命令查询出来。
 
 # 写这个dirtory 
 ```bash
